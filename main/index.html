@@ -11,33 +11,35 @@
 <body>
   <div class="cl">
     <div class="res">
-      <p class="result">0</p>
+      <input type="text" class="res" id="display" disabled>
     </div>
-    <button id="" class="cls">C</button>
-    <button id="" class="cls">÷</button>
-    <button id="" class="cls">X</button>
-    <button id="" class="cls">D</button>
+    <button id="" class="cls" onclick="clear()">C</button>
+    <button id="" class="cls" onclick="set(÷)">÷</button>
+    <button id="" class="cls" onclick="set(x)">X</button>
+    <button id="" class="cls" onclick="clear()">D</button>
     <br>
-    <button id="" class="">7</button>
-    <button id="" class="">8</button>
-    <button id="" class="">9</button>
-    <button id="" class="cls">-</button>
+    <button id="" class="" onclick="add(7)">7</button>
+    <button id="" class="" onclick="add(8)">8</button>
+    <button id="" class="" onclick="add(9)">9</button>
+    <button id="" class="cls" onclick="set(-)">-</button>
     <br>
 
-    <button id="" class="">4</button>
-    <button id="" class="">5</button>
-    <button id="" class="">6</button>
-    <button id="" class="cls">+</button>
+    <button id="" class="" onclick="add(4)">4</button>
+    <button id="" class="" onclick="add(5)">5</button>
+    <button id="" class="" onclick="add(6)">6</button>
+    <button id="" class="cls" onclick="set(+)">+</button>
     <br>
-    <button id="" class="">1</button>
-    <button id="" class="">2</button>
-    <button id="" class="">3</button>
-    <button id="" class="clsi">=</button>
+    <button id="" class="" onclick="add(1)">1</button>
+    <button id="" class="" onclick="add(2)">2</button>
+    <button id="" class="" onclick="add(3)">3</button>
+    <button id="" class="clsi" onclick="calculate()">=</button>
     <br>
-    <button id="" class="cls">%</button>
-    <button id="" class="">0</button>
-    <button id="" class="cls">.</button>
+    <button id="" class="cls" onclick="set(%)">%</button>
+    <button id="" class="" onclick="add(0)">0</button>
+    <button id="" class="cls" onclick="add(.)">.</button>
   </div>
+  
+  <<script src="app.js"></script>
 </body>
 
 </html>
